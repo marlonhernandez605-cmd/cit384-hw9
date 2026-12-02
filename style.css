@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2e9e4;
+    color: #22223b;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    background-color: #4a4e69;
+    color: white;
+    padding: 15px;
+    border-radius: 8px 8px 0 0;
+    margin-bottom: 0;
+}
+
+#dateOutput,
+#numberConversionOutput,
+#mathOutput {
+    background-color: white;
+    padding: 20px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 2px 6px #00000015;
+}
+
+p {
+    line-height: 1.6;
+}
